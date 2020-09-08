@@ -8,7 +8,7 @@ Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuraavat muutokset:
 
 ## Scripti ryhmäkäytäntöjen dokumentointiin
 
-```
+```powershell
 #Kerätään tiedot GPO-reporttiin.
 
 #Kysytään käyttäjältä mihin tiedostoon käyttäjät dokumentoidaan.
