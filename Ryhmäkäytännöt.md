@@ -7,6 +7,7 @@ Toimialuetta koskevaan ryhmäkäytäntöön tehtiin seuraavat muutokset:
 * Pakotettu uloskirjaus sallittujen kirjautusmisaikojen ulkopuolella.
 
 ## Scripti ryhmäkäytäntöjen dokumentointiin
+Ryhmäkäytännöt voi dokumentoida scriptin `GPO-raportti.ps1` avulla.
 
 ```powershell
 #Kerätään tiedot GPO-reporttiin.
