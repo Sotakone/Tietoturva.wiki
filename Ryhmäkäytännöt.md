@@ -18,3 +18,7 @@ $Tiedosto = Read-Host "Anna tiedoston polku ja nimi"
 #Luodaan kaikki GPO:t sisältävä HTML-raportti ja talletetaan se.
 Get-GPOReport -All -ReportType Html -Path $Tiedosto
 ```
+
+## Ryhmäkäytäntöraportti
+
+[GPO-raportti](https://github.com/Sotakone/Tietoturva/blob/master/gpo-raportti.html)
