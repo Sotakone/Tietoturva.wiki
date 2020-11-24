@@ -40,3 +40,11 @@ target: default
 	rule family="ipv4" source address="172.16.0.0/12" drop
 	rule family="ipv4" source address="10.0.0.0/8" drop
 ```
+
+`rich rules`-säännössä kielletään public-verkosta liikenne intranet-osoitteista. Lisäksi olisi hyvä kietää liikenne muistakin erikoiskäyttöön varatuista IP-osoitteista eli ns. bogon-verkoista.
+
+###Reitityksen toteutus
+
+Reititys totetutetaan luomalla sallivat säännöt verkkokorttien välille. Esim. reititys sisäverkosta DMZ-verkkoon määritellään seuraavasti:
+
+`firewall-cmd --permanent --direct --add-rule ipv4 filter FORWARD 0 -i ens37 -o ens38 -j ACCEPT`
