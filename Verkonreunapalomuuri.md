@@ -48,3 +48,7 @@ target: default
 Reititys totetutetaan luomalla sallivat säännöt verkkokorttien välille. Esim. reititys sisäverkosta DMZ-verkkoon määritellään seuraavasti:
 
 `firewall-cmd --permanent --direct --add-rule ipv4 filter FORWARD 0 -i ens37 -o ens38 -j ACCEPT`
+
+##OPNsense-palomuuri
+
+OPNsense on FreeBSD-käyttöjärjestelmän päälle rakennettu palomuuri. Se voidaan asentaa useammalle laitealustalle tai käyttää sitä pilvipalveluiden suojaamiseen. Ratkaisu toimii myös virtualisoituna.
